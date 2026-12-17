@@ -1,0 +1,2 @@
+#!/bin/bash
+exec /workspace/re-auto/venv/bin/python /workspace/re-auto/re_auto.py "$@"
