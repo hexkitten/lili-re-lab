@@ -1,0 +1,845 @@
+1400e084d  POP_VREG_Q   v40 = 0x2
+1400e084f  POP_VREG_Q   v30 = 0x0
+1400e0851  POP_VREG_Q   vb0 = 0x0
+1400e0853  POP_VREG_Q   v00 = 0x0
+1400e0855  POP_VREG_Q   v80 = 0x0
+1400e0857  POP_VREG_Q   v88 = 0x0
+1400e0859  POP_VREG_Q   v10 = 0x0
+1400e085b  POP_VREG_Q   v90 = 0x0
+1400e085d  POP_VREG_Q   v98 = 0x0
+1400e085f  POP_VREG_Q   v48 = 0x0
+1400e0861  POP_VREG_Q   v38 = 0x0
+1400e0863  POP_VREG_Q   va8 = 0x0
+1400e0865  POP_VREG_Q   va0 = 0x0
+1400e0867  POP_VREG_Q   v58 = 0x0
+1400e0869  POP_VREG_Q   v60 = 0x0
+1400e086b  POP_VREG_Q   v08 = 0x0
+1400e086d  POP_VREG_Q   v20 = 0x31
+1400e086f  PUSH_IMM_Q   0x0
+1400e0878  PUSH_VREG_Q  v00 = 0x0
+1400e087a  ADD_Q        in=['0x0', '0x0'] out=['0x0', '0x46']
+1400e087b  POP_VREG_Q   v50 = 0x46
+1400e087d  POP_VREG_Q   vc0 = 0x0
+1400e087f  PUSH_VSP     in=[] out=['0x7ff80000']
+1400e0880  POP_VREG_Q   vc8 = 0x7ff80000
+1400e0882  PUSH_VREG_Q  v80 = 0x0
+1400e0884  POP_VREG_Q   vd0 = 0x0
+1400e0886  PUSH_VREG_Q  va0 = 0x0
+1400e0888  POP_VREG_Q   vd8 = 0x0
+1400e088a  PUSH_VREG_Q  vb0 = 0x0
+1400e088c  POP_VREG_Q   ve0 = 0x0
+1400e088e  PUSH_VREG_Q  v90 = 0x0
+1400e0890  POP_VREG_Q   ve8 = 0x0
+1400e0892  PUSH_VREG_Q  v40 = 0x2
+1400e0894  PUSH_VSP     in=[] out=['0x7ff7fff8']
+1400e0895  POP_VREG_Q   vc8 = 0x7ff7fff8
+1400e0897  PUSH_VREG_Q  v38 = 0x0
+1400e0899  PUSH_VSP     in=[] out=['0x7ff7fff0']
+1400e089a  POP_VREG_Q   vc8 = 0x7ff7fff0
+1400e089c  PUSH_VREG_Q  v20 = 0x31
+1400e089e  PUSH_VSP     in=[] out=['0x7ff7ffe8']
+1400e089f  POP_VREG_Q   vc8 = 0x7ff7ffe8
+1400e08a1  PUSH_VREG_Q  v90 = 0x0
+1400e08a3  PUSH_VSP     in=[] out=['0x7ff7ffe0']
+1400e08a4  POP_VREG_Q   vc8 = 0x7ff7ffe0
+1400e08a6  PUSH_VREG_Q  v48 = 0x0
+1400e08a8  PUSH_VSP     in=[] out=['0x7ff7ffd8']
+1400e08a9  POP_VREG_Q   vc8 = 0x7ff7ffd8
+1400e08ab  PUSH_IMM_D   0x1
+1400e08b0  POP_VREG_D   v38 = 0x1
+1400e08b2  PUSH_IMM_D   0x0
+1400e08b7  POP_VREG_D   v3c = 0x0
+1400e08b9  PUSH_VREG_D  v20 = 0x31
+1400e08bb  PUSH_VREG_D  v38 = 0x1
+1400e08bd  CPUID        in=['0x1', '0x31'] out=['0x306c4', '0x800', '0xced82203', '0x78bfbfd']
+1400e08be  POP_VREG_D   v48 = 0x78bfbfd
+1400e08c0  POP_VREG_D   v20 = 0xced82203
+1400e08c2  POP_VREG_D   v90 = 0x800
+1400e08c4  POP_VREG_D   v38 = 0x306c4
+1400e08c6  PUSH_IMM_D   0x0
+1400e08cb  POP_VREG_D   v3c = 0x0
+1400e08cd  PUSH_IMM_D   0x0
+1400e08d2  POP_VREG_D   v94 = 0x0
+1400e08d4  PUSH_IMM_D   0x0
+1400e08d9  POP_VREG_D   v24 = 0x0
+1400e08db  PUSH_IMM_D   0x0
+1400e08e0  POP_VREG_D   v4c = 0x0
+1400e08e2  PUSH_VREG_D  v38 = 0x306c4
+1400e08e4  POP_VREG_D   v20 = 0x306c4
+1400e08e6  PUSH_IMM_D   0x0
+1400e08eb  POP_VREG_D   v24 = 0x0
+1400e08ed  PUSH_IMM_D   0xff0
+1400e08f2  PUSH_VREG_D  v20 = 0x306c4
+1400e08f4  NAND_D       in=['0x306c4', '0xff0'] out=['0xfffff93f', '0x86']
+1400e08f5  POP_VREG_Q   vb8 = 0x86
+1400e08f7  PUSH_VSP     in=[] out=['0x7ff7ffd4']
+1400e08f8  READ_SS_D    in=['0x7ff7ffd4', '0xfffff93f'] out=['0xfffff93f']
+1400e08f9  NAND_D       in=['0xfffff93f', '0xfffff93f'] out=['0x6c0', '0x6']
+1400e08fa  POP_VREG_Q   v78 = 0x6
+1400e08fc  POP_VREG_D   v20 = 0x6c0
+1400e08fe  PUSH_IMM_D   0x0
+1400e0903  POP_VREG_D   v24 = 0x0
+1400e0905  PUSH_IMM_D   0xfe0
+1400e090a  PUSH_VREG_D  v20 = 0x6c0
+1400e090c  SUB_D        in=['0x6c0', '0xfe0'] out=['0xfffff6e0', '0x83']
+1400e090d  POP_VREG_Q   v50 = 0x83
+1400e090f  POP_VREG_D   v40 = 0xfffff6e0
+1400e0911  PUSH_IMM_W   0x6
+1400e0914  PUSH_VREG_Q  v50 = 0x83
+1400e0916  SHR_Q        in=['0x83', '0x6'] out=['0x2', '0x2']
+1400e0917  POP_VREG_Q   v40 = 0x2
+1400e0919  PUSH_VSP     in=[] out=['0x7ff7ffd0']
+1400e091a  READ_SS_Q    in=['0x7ff7ffd0', '0x2'] out=['0x2']
+1400e091b  NAND_Q       in=['0x2', '0x2'] out=['0xfffffffffffffffd', '0x82']
+1400e091c  POP_VREG_Q   vb8 = 0x82
+1400e091e  PUSH_IMM_Q   0x1
+1400e0927  NAND_Q       in=['0x1', '0xfffffffffffffffd'] out=['0xfffffffffffffffe', '0x82']
+1400e0928  POP_VREG_Q   v28 = 0x82
+1400e092a  PUSH_VSP     in=[] out=['0x7ff7ffd0']
+1400e092b  READ_SS_Q    in=['0x7ff7ffd0', '0xfffffffffffffffe'] out=['0xfffffffffffffffe']
+1400e092c  NAND_Q       in=['0xfffffffffffffffe', '0xfffffffffffffffe'] out=['0x1', '0x2']
+1400e092d  POP_VREG_Q   vb8 = 0x2
+1400e092f  PUSH_IMM_Q   0xffffffffffffffff
+1400e0938  ADD_Q        in=['0xffffffffffffffff', '0x1'] out=['0x0', '0x57']
+1400e0939  POP_VREG_Q   v18 = 0x57
+1400e093b  POP_VREG_Q   vb8 = 0x0
+1400e093d  PUSH_IMM_Q   0x1400bd357
+1400e0946  PUSH_VREG_Q  vb8 = 0x0
+1400e0948  PUSH_VREG_Q  vb8 = 0x0
+1400e094a  NOR_Q        in=['0x0', '0x0'] out=['0xffffffffffffffff', '0x86']
+1400e094b  POP_VREG_Q   v68 = 0x86
+1400e094d  NAND_Q       in=['0xffffffffffffffff', '0x1400bd357'] out=['0xfffffffebff42ca8', '0x82']
+1400e094e  POP_VREG_Q   v68 = 0x82
+1400e0950  PUSH_VSP     in=[] out=['0x7ff7ffd0']
+1400e0951  READ_SS_Q    in=['0x7ff7ffd0', '0xfffffffebff42ca8'] out=['0xfffffffebff42ca8']
+1400e0952  NOR_Q        in=['0xfffffffebff42ca8', '0xfffffffebff42ca8'] out=['0x1400bd357', '0x2']
+1400e0953  POP_VREG_Q   v70 = 0x2
+1400e0955  PUSH_IMM_Q   0x1400bd2de
+1400e095e  PUSH_VREG_Q  vb8 = 0x0
+1400e0960  NAND_Q       in=['0x0', '0x1400bd2de'] out=['0xffffffffffffffff', '0x86']
+1400e0961  POP_VREG_Q   v78 = 0x86
+1400e0963  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+1400e0964  READ_SS_Q    in=['0x7ff7ffc8', '0xffffffffffffffff'] out=['0xffffffffffffffff']
+1400e0965  NOR_Q        in=['0xffffffffffffffff', '0xffffffffffffffff'] out=['0x0', '0x46']
+1400e0966  POP_VREG_Q   v40 = 0x46
+1400e0968  ADD_Q        in=['0x0', '0x1400bd357'] out=['0x1400bd357', '0x2']
+1400e0969  POP_VREG_Q   v78 = 0x2
+1400e096b  PUSH_VREG_Q  v00 = 0x0
+1400e096d  ADD_Q        in=['0x0', '0x1400bd357'] out=['0x1400bd357', '0x2']
+1400e096e  POP_VREG_Q   v78 = 0x2
+1400e0970  POP_VREG_Q   v70 = 0x1400bd357
+1400e0972  PUSH_VREG_Q  v58 = 0x0
+1400e0974  PUSH_VREG_Q  v88 = 0x0
+1400e0976  PUSH_VREG_Q  v80 = 0x0
+1400e0978  PUSH_VREG_Q  va8 = 0x0
+1400e097a  PUSH_VREG_Q  v08 = 0x0
+1400e097c  PUSH_VREG_Q  v30 = 0x0
+1400e097e  PUSH_VREG_Q  v20 = 0x6c0
+1400e0980  PUSH_VREG_Q  vb0 = 0x0
+1400e0982  PUSH_VREG_Q  v98 = 0x0
+1400e0984  PUSH_VREG_Q  v60 = 0x0
+1400e0986  PUSH_VREG_Q  va0 = 0x0
+1400e0988  PUSH_VREG_Q  v10 = 0x0
+1400e098a  PUSH_VREG_Q  v00 = 0x0
+1400e098c  PUSH_VREG_Q  v90 = 0x800
+1400e098e  PUSH_VREG_Q  v50 = 0x83
+1400e0990  PUSH_VREG_Q  v38 = 0x306c4
+1400e0992  PUSH_VREG_Q  v48 = 0x78bfbfd
+1400e0994  PUSH_VREG_Q  v70 = 0x1400bd357
+1400e0996  JMP          in=['0x1400bd357'] out=[] mem=[('R', '0x1400bd357', '0x4e')]
+1400bd357  POP_VREG_Q   v20 = 0x78bfbfd
+1400bd359  POP_VREG_Q   v40 = 0x306c4
+1400bd35b  POP_VREG_Q   v68 = 0x83
+1400bd35d  POP_VREG_Q   v48 = 0x800
+1400bd35f  POP_VREG_Q   v38 = 0x0
+1400bd361  POP_VREG_Q   v88 = 0x0
+1400bd363  POP_VREG_Q   v00 = 0x0
+1400bd365  POP_VREG_Q   v98 = 0x0
+1400bd367  POP_VREG_Q   va0 = 0x0
+1400bd369  POP_VREG_Q   v90 = 0x0
+1400bd36b  POP_VREG_Q   v18 = 0x6c0
+1400bd36d  POP_VREG_Q   v60 = 0x0
+1400bd36f  POP_VREG_Q   v28 = 0x0
+1400bd371  POP_VREG_Q   v10 = 0x0
+1400bd373  POP_VREG_Q   v70 = 0x0
+1400bd375  POP_VREG_Q   v50 = 0x0
+1400bd377  POP_VREG_Q   v30 = 0x0
+1400bd379  PUSH_IMM_Q   0x0
+1400bd382  PUSH_VREG_Q  v38 = 0x0
+1400bd384  ADD_Q        in=['0x0', '0x0'] out=['0x0', '0x46']
+1400bd385  POP_VREG_Q   v08 = 0x46
+1400bd387  POP_VREG_Q   vc0 = 0x0
+1400bd389  PUSH_IMM_D   0xff000000
+1400bd38e  PUSH_VREG_D  v48 = 0x800
+1400bd390  PUSH_VREG_D  v48 = 0x800
+1400bd392  NAND_D       in=['0x800', '0x800'] out=['0xfffff7ff', '0x86']
+1400bd393  POP_VREG_Q   v58 = 0x86
+1400bd395  NOR_D        in=['0xfffff7ff', '0xff000000'] out=['0x800', '0x6']
+1400bd396  POP_VREG_Q   v08 = 0x6
+1400bd398  POP_VREG_D   v48 = 0x800
+1400bd39a  PUSH_IMM_D   0x0
+1400bd39f  POP_VREG_D   v4c = 0x0
+1400bd3a1  PUSH_VREG_D  v48 = 0x800
+1400bd3a3  PUSH_VREG_D  v40 = 0x306c4
+1400bd3a5  ADD_D        in=['0x306c4', '0x800'] out=['0x30ec4', '0x2']
+1400bd3a6  POP_VREG_Q   v08 = 0x2
+1400bd3a8  POP_VREG_D   v40 = 0x30ec4
+1400bd3aa  PUSH_IMM_D   0x0
+1400bd3af  POP_VREG_D   v44 = 0x0
+1400bd3b1  PUSH_IMM_Q   0x60
+1400bd3ba  READ_GS_Q    in=['0x60'] out=['0x7fe01000'] mem=[('R', '0x7fe00060', '0x7fe01000')]
+1400bd3bb  POP_VREG_Q   v08 = 0x7fe01000
+1400bd3bd  PUSH_IMM_W   0x0
+1400bd3c0  PUSH_VREG_Q  v08 = 0x7fe01000
+1400bd3c2  PUSH_IMM_Q   0x120
+1400bd3cb  ADD_Q        in=['0x120', '0x7fe01000'] out=['0x7fe01120', '0x2']
+1400bd3cc  POP_VREG_Q   v78 = 0x2
+1400bd3ce  READ_W       in=['0x7fe01120'] out=['0x4a65'] mem=[('R', '0x7fe01120', '0x4a65')]
+1400bd3cf  POP_VREG_D   v08 = 0x4a65
+1400bd3d1  PUSH_IMM_D   0x0
+1400bd3d6  POP_VREG_D   v0c = 0x0
+1400bd3d8  PUSH_IMM_W   0x7
+1400bd3db  PUSH_VREG_D  v08 = 0x4a65
+1400bd3dd  SHL_D        in=['0x4a65', '0x7'] out=['0x253280', '0x2']
+1400bd3de  POP_VREG_Q   v78 = 0x2
+1400bd3e0  POP_VREG_D   v08 = 0x253280
+1400bd3e2  PUSH_IMM_D   0x0
+1400bd3e7  POP_VREG_D   v0c = 0x0
+1400bd3e9  PUSH_VREG_D  v08 = 0x253280
+1400bd3eb  PUSH_VREG_D  v40 = 0x30ec4
+1400bd3ed  ADD_D        in=['0x30ec4', '0x253280'] out=['0x284144', '0x6']
+1400bd3ee  POP_VREG_Q   v58 = 0x6
+1400bd3f0  POP_VREG_D   v40 = 0x284144
+1400bd3f2  PUSH_IMM_D   0x0
+1400bd3f7  POP_VREG_D   v44 = 0x0
+1400bd3f9  PUSH_IMM_Q   0x14004a900
+1400bd402  PUSH_VREG_Q  v38 = 0x0
+1400bd404  ADD_Q        in=['0x0', '0x14004a900'] out=['0x14004a900', '0x6']
+1400bd405  POP_VREG_Q   vb0 = 0x6
+1400bd407  READ_Q       in=['0x14004a900'] out=['0x50000000'] mem=[('R', '0x14004a900', '0x50000000')]
+1400bd408  POP_VREG_Q   v20 = 0x50000000
+1400bd40a  PUSH_VREG_D  v20 = 0x50000000
+1400bd40c  PUSH_VREG_D  v20 = 0x50000000
+1400bd40e  NOR_D        in=['0x50000000', '0x50000000'] out=['0xafffffff', '0x86']
+1400bd40f  POP_VREG_Q   va8 = 0x86
+1400bd411  PUSH_VREG_D  v40 = 0x284144
+1400bd413  PUSH_VREG_D  v40 = 0x284144
+1400bd415  NOR_D        in=['0x284144', '0x284144'] out=['0xffd7bebb', '0x86']
+1400bd416  POP_VREG_Q   vb0 = 0x86
+1400bd418  NOR_D        in=['0xffd7bebb', '0xafffffff'] out=['0x0', '0x46']
+1400bd419  POP_VREG_Q   v78 = 0x46
+1400bd41b  PUSH_VREG_D  v20 = 0x50000000
+1400bd41d  PUSH_VREG_D  v40 = 0x284144
+1400bd41f  NOR_D        in=['0x284144', '0x50000000'] out=['0xafd7bebb', '0x86']
+1400bd420  POP_VREG_Q   v80 = 0x86
+1400bd422  NOR_D        in=['0xafd7bebb', '0x0'] out=['0x50284144', '0x6']
+1400bd423  POP_VREG_Q   vb0 = 0x6
+1400bd425  POP_VREG_D   v40 = 0x50284144
+1400bd427  PUSH_IMM_D   0x0
+1400bd42c  POP_VREG_D   v44 = 0x0
+1400bd42e  PUSH_VREG_Q  v20 = 0x50000000
+1400bd430  PUSH_IMM_Q   0x158
+1400bd439  ADD_Q        in=['0x158', '0x50000000'] out=['0x50000158', '0x2']
+1400bd43a  POP_VREG_Q   v80 = 0x2
+1400bd43c  READ_D       in=['0x50000158'] out=['0xe7a09687'] mem=[('R', '0x50000158', '0xe7a09687')]
+1400bd43d  POP_VREG_D   v18 = 0xe7a09687
+1400bd43f  PUSH_IMM_D   0x0
+1400bd444  POP_VREG_D   v1c = 0x0
+1400bd446  PUSH_IMM_D   0x185f697a
+1400bd44b  PUSH_VREG_D  v18 = 0xe7a09687
+1400bd44d  NAND_D       in=['0xe7a09687', '0x185f697a'] out=['0xfffffffd', '0x82']
+1400bd44e  POP_VREG_Q   v48 = 0x82
+1400bd450  PUSH_IMM_D   0xe7a09685
+1400bd455  PUSH_VREG_D  v18 = 0xe7a09687
+1400bd457  PUSH_VREG_D  v18 = 0xe7a09687
+1400bd459  NOR_D        in=['0xe7a09687', '0xe7a09687'] out=['0x185f6978', '0x6']
+1400bd45a  POP_VREG_Q   v58 = 0x6
+1400bd45c  NAND_D       in=['0x185f6978', '0xe7a09685'] out=['0xffffffff', '0x86']
+1400bd45d  POP_VREG_Q   v78 = 0x86
+1400bd45f  NAND_D       in=['0xffffffff', '0xfffffffd'] out=['0x2', '0x2']
+1400bd460  POP_VREG_Q   v48 = 0x2
+1400bd462  POP_VREG_D   v18 = 0x2
+1400bd464  PUSH_IMM_D   0x0
+1400bd469  POP_VREG_D   v1c = 0x0
+1400bd46b  PUSH_IMM_Q   0x30
+1400bd474  PUSH_VREG_Q  v20 = 0x50000000
+1400bd476  ADD_Q        in=['0x50000000', '0x30'] out=['0x50000030', '0x6']
+1400bd477  POP_VREG_Q   vb8 = 0x6
+1400bd479  POP_VREG_Q   v78 = 0x50000030
+1400bd47b  PUSH_VREG_Q  v18 = 0x2
+1400bd47d  PUSH_VREG_Q  v40 = 0x50284144
+1400bd47f  PUSH_VREG_Q  v70 = 0x0
+1400bd481  PUSH_VREG_Q  v98 = 0x0
+1400bd483  PUSH_VREG_Q  v00 = 0x0
+1400bd485  PUSH_VREG_Q  v30 = 0x0
+1400bd487  PUSH_VREG_Q  v88 = 0x0
+1400bd489  PUSH_VREG_Q  v10 = 0x0
+1400bd48b  PUSH_VREG_Q  v60 = 0x0
+1400bd48d  PUSH_VREG_Q  v28 = 0x0
+1400bd48f  PUSH_VREG_Q  v08 = 0x253280
+1400bd491  PUSH_VREG_Q  v38 = 0x0
+1400bd493  PUSH_VREG_Q  v68 = 0x83
+1400bd495  PUSH_VREG_Q  v90 = 0x0
+1400bd497  PUSH_VREG_Q  v78 = 0x50000030
+1400bd499  PUSH_VREG_Q  v50 = 0x0
+1400bd49b  PUSH_VREG_Q  va0 = 0x0
+1400bd49d  POP_VREG_Q   v48 = 0x0
+1400bd49f  POP_VREG_Q   v80 = 0x0
+1400bd4a1  POP_VREG_Q   va0 = 0x50000030
+1400bd4a3  POP_VREG_Q   vb8 = 0x0
+1400bd4a5  POP_VREG_Q   v90 = 0x83
+1400bd4a7  POP_VREG_Q   v38 = 0x0
+1400bd4a9  POP_VREG_Q   v78 = 0x253280
+1400bd4ab  POP_VREG_Q   v58 = 0x0
+1400bd4ad  POP_VREG_Q   v20 = 0x0
+1400bd4af  POP_VREG_Q   v68 = 0x0
+1400bd4b1  POP_VREG_Q   v28 = 0x0
+1400bd4b3  POP_VREG_Q   v50 = 0x0
+1400bd4b5  POP_VREG_Q   v08 = 0x0
+1400bd4b7  POP_VREG_Q   v30 = 0x0
+1400bd4b9  POP_VREG_Q   v98 = 0x0
+1400bd4bb  POP_VREG_Q   v40 = 0x50284144
+1400bd4bd  POP_VREG_Q   vb0 = 0x2
+1400bd4bf  PUSH_IMM_Q   0x0
+1400bd4c8  PUSH_VREG_Q  v38 = 0x0
+1400bd4ca  ADD_Q        in=['0x0', '0x0'] out=['0x0', '0x46']
+1400bd4cb  POP_VREG_Q   v00 = 0x46
+1400bd4cd  POP_VREG_Q   vc0 = 0x0
+1400bd4cf  PUSH_VREG_Q  va0 = 0x50000030
+1400bd4d1  READ_D       in=['0x50000030'] out=['0x9b2ebec7'] mem=[('R', '0x50000030', '0x9b2ebec7')]
+1400bd4d2  POP_VREG_D   v78 = 0x9b2ebec7
+1400bd4d4  PUSH_IMM_D   0x0
+1400bd4d9  POP_VREG_D   v7c = 0x0
+1400bd4db  PUSH_IMM_D   0x34f9007c
+1400bd4e0  PUSH_VREG_D  v78 = 0x9b2ebec7
+1400bd4e2  PUSH_VREG_D  v78 = 0x9b2ebec7
+1400bd4e4  NAND_D       in=['0x9b2ebec7', '0x9b2ebec7'] out=['0x64d14138', '0x2']
+1400bd4e5  POP_VREG_Q   v60 = 0x2
+1400bd4e7  NOR_D        in=['0x64d14138', '0x34f9007c'] out=['0x8b06be83', '0x82']
+1400bd4e8  POP_VREG_Q   v10 = 0x82
+1400bd4ea  PUSH_IMM_D   0xcb06ff83
+1400bd4ef  PUSH_VREG_D  v78 = 0x9b2ebec7
+1400bd4f1  NOR_D        in=['0x9b2ebec7', '0xcb06ff83'] out=['0x24d10038', '0x2']
+1400bd4f2  POP_VREG_Q   v88 = 0x2
+1400bd4f4  NOR_D        in=['0x24d10038', '0x8b06be83'] out=['0x50284144', '0x6']
+1400bd4f5  POP_VREG_Q   v18 = 0x6
+1400bd4f7  POP_VREG_D   v78 = 0x50284144
+1400bd4f9  PUSH_IMM_D   0x0
+1400bd4fe  POP_VREG_D   v7c = 0x0
+1400bd500  PUSH_VREG_D  v78 = 0x50284144
+1400bd502  PUSH_VREG_D  v40 = 0x50284144
+1400bd504  SUB_D        in=['0x50284144', '0x50284144'] out=['0x0', '0x46']
+1400bd505  POP_VREG_Q   v60 = 0x46
+1400bd507  POP_VREG_D   v00 = 0x0
+1400bd509  PUSH_IMM_W   0x6
+1400bd50c  PUSH_VREG_Q  v60 = 0x46
+1400bd50e  SHR_Q        in=['0x46', '0x6'] out=['0x1', '0x2']
+1400bd50f  POP_VREG_Q   v18 = 0x2
+1400bd511  PUSH_IMM_Q   0x1
+1400bd51a  NAND_Q       in=['0x1', '0x1'] out=['0xfffffffffffffffe', '0x82']
+1400bd51b  POP_VREG_Q   v88 = 0x82
+1400bd51d  PUSH_VSP     in=[] out=['0x7ff7ffd0']
+1400bd51e  READ_SS_Q    in=['0x7ff7ffd0', '0xfffffffffffffffe'] out=['0xfffffffffffffffe']
+1400bd51f  NAND_Q       in=['0xfffffffffffffffe', '0xfffffffffffffffe'] out=['0x1', '0x2']
+1400bd520  POP_VREG_Q   v00 = 0x2
+1400bd522  PUSH_IMM_Q   0xffffffffffffffff
+1400bd52b  ADD_Q        in=['0xffffffffffffffff', '0x1'] out=['0x0', '0x57']
+1400bd52c  POP_VREG_Q   v88 = 0x57
+1400bd52e  POP_VREG_Q   v00 = 0x0
+1400bd530  PUSH_IMM_Q   0x1400f4495
+1400bd539  PUSH_VREG_Q  v00 = 0x0
+1400bd53b  PUSH_VREG_Q  v00 = 0x0
+1400bd53d  NOR_Q        in=['0x0', '0x0'] out=['0xffffffffffffffff', '0x86']
+1400bd53e  POP_VREG_Q   va8 = 0x86
+1400bd540  NAND_Q       in=['0xffffffffffffffff', '0x1400f4495'] out=['0xfffffffebff0bb6a', '0x86']
+1400bd541  POP_VREG_Q   v10 = 0x86
+1400bd543  PUSH_VSP     in=[] out=['0x7ff7ffd0']
+1400bd544  READ_SS_Q    in=['0x7ff7ffd0', '0xfffffffebff0bb6a'] out=['0xfffffffebff0bb6a']
+1400bd545  NAND_Q       in=['0xfffffffebff0bb6a', '0xfffffffebff0bb6a'] out=['0x1400f4495', '0x6']
+1400bd546  POP_VREG_Q   v90 = 0x6
+1400bd548  PUSH_IMM_Q   0x14007d961
+1400bd551  PUSH_VREG_Q  v00 = 0x0
+1400bd553  NAND_Q       in=['0x0', '0x14007d961'] out=['0xffffffffffffffff', '0x86']
+1400bd554  POP_VREG_Q   va8 = 0x86
+1400bd556  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+1400bd557  READ_SS_Q    in=['0x7ff7ffc8', '0xffffffffffffffff'] out=['0xffffffffffffffff']
+1400bd558  NOR_Q        in=['0xffffffffffffffff', '0xffffffffffffffff'] out=['0x0', '0x46']
+1400bd559  POP_VREG_Q   v70 = 0x46
+1400bd55b  ADD_Q        in=['0x0', '0x1400f4495'] out=['0x1400f4495', '0x6']
+1400bd55c  POP_VREG_Q   va8 = 0x6
+1400bd55e  PUSH_VREG_Q  v38 = 0x0
+1400bd560  ADD_Q        in=['0x0', '0x1400f4495'] out=['0x1400f4495', '0x6']
+1400bd561  POP_VREG_Q   v88 = 0x6
+1400bd563  POP_VREG_Q   v10 = 0x1400f4495
+1400bd565  PUSH_VREG_Q  v50 = 0x0
+1400bd567  PUSH_VREG_Q  v40 = 0x50284144
+1400bd569  PUSH_VREG_Q  v80 = 0x0
+1400bd56b  PUSH_VREG_Q  v98 = 0x0
+1400bd56d  PUSH_VREG_Q  v68 = 0x0
+1400bd56f  PUSH_VREG_Q  v20 = 0x0
+1400bd571  PUSH_VREG_Q  va0 = 0x50000030
+1400bd573  PUSH_VREG_Q  v38 = 0x0
+1400bd575  PUSH_VREG_Q  v60 = 0x46
+1400bd577  PUSH_VREG_Q  v48 = 0x0
+1400bd579  PUSH_VREG_Q  v58 = 0x0
+1400bd57b  PUSH_VREG_Q  v78 = 0x50284144
+1400bd57d  PUSH_VREG_Q  v30 = 0x0
+1400bd57f  PUSH_VREG_Q  v08 = 0x0
+1400bd581  PUSH_VREG_Q  v28 = 0x0
+1400bd583  PUSH_VREG_Q  vb0 = 0x2
+1400bd585  PUSH_VREG_Q  vb8 = 0x0
+1400bd587  PUSH_VREG_Q  v10 = 0x1400f4495
+1400bd589  JMP          in=['0x1400f4495'] out=[] mem=[('R', '0x1400f4495', '0x4e')]
+1400f4495  POP_VREG_Q   v58 = 0x0
+1400f4497  POP_VREG_Q   v80 = 0x2
+1400f4499  POP_VREG_Q   va0 = 0x0
+1400f449b  POP_VREG_Q   va8 = 0x0
+1400f449d  POP_VREG_Q   v60 = 0x0
+1400f449f  POP_VREG_Q   v18 = 0x50284144
+1400f44a1  POP_VREG_Q   v28 = 0x0
+1400f44a3  POP_VREG_Q   v38 = 0x0
+1400f44a5  POP_VREG_Q   v30 = 0x46
+1400f44a7  POP_VREG_Q   v00 = 0x0
+1400f44a9  POP_VREG_Q   vb0 = 0x50000030
+1400f44ab  POP_VREG_Q   v78 = 0x0
+1400f44ad  POP_VREG_Q   v08 = 0x0
+1400f44af  POP_VREG_Q   v50 = 0x0
+1400f44b1  POP_VREG_Q   v90 = 0x0
+1400f44b3  POP_VREG_Q   v10 = 0x50284144
+1400f44b5  POP_VREG_Q   v98 = 0x0
+1400f44b7  PUSH_IMM_Q   0x0
+1400f44c0  PUSH_VREG_Q  v00 = 0x0
+1400f44c2  ADD_Q        in=['0x0', '0x0'] out=['0x0', '0x46']
+1400f44c3  POP_VREG_Q   v40 = 0x46
+1400f44c5  POP_VREG_Q   vc0 = 0x0
+1400f44c7  POP_VREG_Q   vb0 = 0x0
+1400f44c9  PUSH_VSP     in=[] out=['0x7ff7ffe0']
+1400f44ca  POP_VREG_Q   vc8 = 0x7ff7ffe0
+1400f44cc  POP_VREG_Q   v68 = 0x0
+1400f44ce  PUSH_VSP     in=[] out=['0x7ff7ffe8']
+1400f44cf  POP_VREG_Q   vc8 = 0x7ff7ffe8
+1400f44d1  POP_VREG_Q   v48 = 0x31
+1400f44d3  PUSH_VSP     in=[] out=['0x7ff7fff0']
+1400f44d4  POP_VREG_Q   vc8 = 0x7ff7fff0
+1400f44d6  POP_VREG_Q   v88 = 0x0
+1400f44d8  PUSH_VSP     in=[] out=['0x7ff7fff8']
+1400f44d9  POP_VREG_Q   vc8 = 0x7ff7fff8
+1400f44db  POP_VREG_Q   v70 = 0x2
+1400f44dd  PUSH_VREG_Q  v70 = 0x2
+1400f44df  PUSH_IMM_Q   0xfffffffffffff700
+1400f44e8  NAND_Q       in=['0xfffffffffffff700', '0x2'] out=['0xffffffffffffffff', '0x86']
+1400f44e9  POP_VREG_Q   v18 = 0x86
+1400f44eb  PUSH_VSP     in=[] out=['0x7ff7fff8']
+1400f44ec  READ_SS_Q    in=['0x7ff7fff8', '0xffffffffffffffff'] out=['0xffffffffffffffff']
+1400f44ed  NAND_Q       in=['0xffffffffffffffff', '0xffffffffffffffff'] out=['0x0', '0x46']
+1400f44ee  POP_VREG_Q   v18 = 0x46
+1400f44f0  POPF         in=['0x0'] out=[]
+1400f44f1  PUSH_VSP     in=[] out=['0x7ff80000']
+1400f44f2  POP_VREG_Q   vc8 = 0x7ff80000
+1400f44f4  PUSH_IMM_Q   0x1400be297
+1400f44fd  PUSH_VREG_Q  v00 = 0x0
+1400f44ff  ADD_Q        in=['0x0', '0x1400be297'] out=['0x1400be297', '0x2']
+1400f4500  POP_VREG_Q   v30 = 0x2
+1400f4502  POP_VREG_Q   v80 = 0x1400be297
+1400f4504  PUSH_VREG_Q  v78 = 0x0
+1400f4506  PUSH_VREG_Q  v08 = 0x0
+1400f4508  PUSH_VREG_Q  vb0 = 0x0
+1400f450a  PUSH_VREG_Q  v58 = 0x0
+1400f450c  PUSH_VREG_Q  v50 = 0x0
+1400f450e  PUSH_VREG_Q  v28 = 0x0
+1400f4510  PUSH_VREG_Q  v68 = 0x0
+1400f4512  PUSH_VREG_Q  v90 = 0x0
+1400f4514  PUSH_VREG_Q  v48 = 0x31
+1400f4516  PUSH_VREG_Q  va8 = 0x0
+1400f4518  PUSH_VREG_Q  va0 = 0x0
+1400f451a  PUSH_VREG_Q  v88 = 0x0
+1400f451c  PUSH_VREG_Q  v70 = 0x2
+1400f451e  PUSH_VREG_Q  v98 = 0x0
+1400f4520  PUSH_VREG_Q  v38 = 0x0
+1400f4522  PUSH_VREG_Q  v00 = 0x0
+1400f4524  PUSH_VREG_Q  v60 = 0x0
+1400f4526  PUSH_VREG_Q  v80 = 0x1400be297
+1400f4528  JMP          in=['0x1400be297'] out=[] mem=[('R', '0x1400be297', '0xba')]
+1400be297  POP_VREG_Q   v80 = 0x0
+1400be299  POP_VREG_Q   v78 = 0x0
+1400be29b  POP_VREG_Q   v48 = 0x0
+1400be29d  POP_VREG_Q   v20 = 0x0
+1400be29f  POP_VREG_Q   v98 = 0x2
+1400be2a1  POP_VREG_Q   v10 = 0x0
+1400be2a3  POP_VREG_Q   v28 = 0x0
+1400be2a5  POP_VREG_Q   v00 = 0x0
+1400be2a7  POP_VREG_Q   vb8 = 0x31
+1400be2a9  POP_VREG_Q   v68 = 0x0
+1400be2ab  POP_VREG_Q   v88 = 0x0
+1400be2ad  POP_VREG_Q   v90 = 0x0
+1400be2af  POP_VREG_Q   va8 = 0x0
+1400be2b1  POP_VREG_Q   v08 = 0x0
+1400be2b3  POP_VREG_Q   v58 = 0x0
+1400be2b5  POP_VREG_Q   v18 = 0x0
+1400be2b7  POP_VREG_Q   v60 = 0x0
+1400be2b9  PUSH_IMM_Q   0x140001650
+1400be2c2  PUSH_VREG_Q  v78 = 0x0
+1400be2c4  ADD_Q        in=['0x0', '0x140001650'] out=['0x140001650', '0x6']
+1400be2c5  POP_VREG_Q   v70 = 0x6
+1400be2c7  POP_VREG_Q   vc0 = 0x140001650
+1400be2c9  PUSH_VREG_D  vb8 = 0x31
+1400be2cb  PUSH_VSP     in=[] out=['0x7ff7fffc']
+1400be2cc  PUSH_IMM_Q   0x4
+1400be2d5  ADD_Q        in=['0x4', '0x7ff7fffc'] out=['0x7ff80000', '0x16']
+1400be2d6  POP_VREG_Q   v30 = 0x16
+1400be2d8  PUSH_IMM_Q   0x8
+1400be2e1  ADD_Q        in=['0x8', '0x7ff80000'] out=['0x7ff80008', '0x2']
+1400be2e2  POP_VREG_Q   v50 = 0x2
+1400be2e4  WRITE_SS_D   in=['0x7ff80008', '0x31'] out=['0x31']
+1400be2e5  PUSH_IMM_Q   0x140001654
+1400be2ee  PUSH_VREG_Q  v78 = 0x0
+1400be2f0  ADD_Q        in=['0x0', '0x140001654'] out=['0x140001654', '0x2']
+1400be2f1  POP_VREG_Q   v50 = 0x2
+1400be2f3  POP_VREG_Q   vc0 = 0x140001654
+1400be2f5  PUSH_VREG_Q  v08 = 0x0
+1400be2f7  PUSH_VSP     in=[] out=['0x7ff7fff8']
+1400be2f8  POP_VREG_Q   vc8 = 0x7ff7fff8
+1400be2fa  PUSH_IMM_Q   0x140001655
+1400be303  PUSH_VREG_Q  v78 = 0x0
+1400be305  ADD_Q        in=['0x0', '0x140001655'] out=['0x140001655', '0x6']
+1400be306  POP_VREG_Q   v50 = 0x6
+1400be308  POP_VREG_Q   vc0 = 0x140001655
+1400be30a  PUSH_IMM_Q   0x30
+1400be313  PUSH_VSP     in=[] out=['0x7ff7fff0']
+1400be314  PUSH_IMM_Q   0x8
+1400be31d  ADD_Q        in=['0x8', '0x7ff7fff0'] out=['0x7ff7fff8', '0x2']
+1400be31e  POP_VREG_Q   va0 = 0x2
+1400be320  SUB_Q        in=['0x7ff7fff8', '0x30'] out=['0x7ff7ffc8', '0x2']
+1400be321  POP_VREG_Q   v70 = 0x2
+1400be323  POP_VSP      in=['0x7ff7ffc8'] out=[]
+1400be324  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+1400be325  POP_VREG_Q   vc8 = 0x7ff7ffc8
+1400be327  PUSH_IMM_Q   0x140001659
+1400be330  PUSH_VREG_Q  v78 = 0x0
+1400be332  ADD_Q        in=['0x0', '0x140001659'] out=['0x140001659', '0x6']
+1400be333  POP_VREG_Q   va0 = 0x6
+1400be335  POP_VREG_Q   vc0 = 0x140001659
+1400be337  PUSH_IMM_Q   0x1400110a2
+1400be340  PUSH_VREG_Q  v78 = 0x0
+1400be342  ADD_Q        in=['0x0', '0x1400110a2'] out=['0x1400110a2', '0x2']
+1400be343  POP_VREG_Q   v98 = 0x2
+1400be345  POP_VREG_Q   vb0 = 0x1400110a2
+1400be347  PUSH_IMM_Q   0x1400879cd
+1400be350  PUSH_VREG_Q  v78 = 0x0
+1400be352  ADD_Q        in=['0x0', '0x1400879cd'] out=['0x1400879cd', '0x2']
+1400be353  POP_VREG_Q   v98 = 0x2
+1400be355  PUSH_IMM_Q   0x14000126c
+1400be35e  PUSH_VREG_Q  v78 = 0x0
+1400be360  ADD_Q        in=['0x0', '0x14000126c'] out=['0x14000126c', '0x6']
+1400be361  POP_VREG_Q   vb8 = 0x6
+1400be363  PUSH_VREG_Q  vb0 = 0x1400110a2
+1400be365  PUSH_VREG_Q  v90 = 0x0
+1400be367  PUSH_VREG_Q  v80 = 0x0
+1400be369  PUSH_VREG_Q  v20 = 0x0
+1400be36b  PUSH_VREG_Q  v00 = 0x0
+1400be36d  PUSH_VREG_Q  v18 = 0x0
+1400be36f  PUSH_VREG_Q  v10 = 0x0
+1400be371  PUSH_VREG_Q  v58 = 0x0
+1400be373  PUSH_VREG_Q  v48 = 0x0
+1400be375  PUSH_VREG_Q  v88 = 0x0
+1400be377  PUSH_VREG_Q  v28 = 0x0
+1400be379  PUSH_VREG_Q  v68 = 0x0
+1400be37b  PUSH_VREG_Q  va8 = 0x0
+1400be37d  PUSH_VREG_Q  v08 = 0x0
+1400be37f  PUSH_VREG_Q  v60 = 0x0
+1400be381  PUSH_VREG_Q  v70 = 0x2
+1400be383  VMEXIT_CALL  in=['0x2', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0'] out=['0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x16', '0x0'] mem=[('R', '0x7ff7ff78', '0x0'), ('R', '0x7ff7ff80', '0x0'), ('R', '0x7ff7ff88', '0x0'), ('R', '0x7ff7ff90', '0x0'), ('R', '0x7ff7ff98', '0x0'), ('R', '0x7ff7ffa0', '0x0'), ('R', '0x7ff7ffa8', '0x0'), ('R', '0x7ff7ffb0', '0x1400110a2'), ('R', '0x7ff7ffb8', '0x14000126c'), ('W', '0x7ff7ffc8', '0x1400110a2'), ('R', '0x7ff7ffc8', '0x1400110a2'), ('W', '0x7ff7ffa8', '0x1400110a2'), ('R', '0x7ff7ffc8', '0x1400110a2'), ('R', '0x1400110a2', '0x1'), ('R', '0x14000d2dc', '0x0'), ('R', '0x7ff7ffc0', '0x1400879cd'), ('W', '0x7ff7ffc0', '0xffffffffff4861ca'), ('W', '0x7ff7ffb8', '0x1400879d7'), ('W', '0x7ff7ffb0', '0x0'), ('W', '0x7ff7ffa8', '0x0'), ('W', '0x7ff7ffa0', '0x0'), ('W', '0x7ff7ff98', '0x0'), ('W', '0x7ff7ff90', '0x1'), ('W', '0x7ff7ff88', '0x0'), ('W', '0x7ff7ff80', '0x0'), ('W', '0x7ff7ff78', '0x0'), ('R', '0x7ff7ffc0', '0xff4861ca'), ('W', '0x7ff7ffb8', '0x0'), ('W', '0x7ff7ffc0', '0x1400110a2'), ('R', '0x14005ac45', '0xba')]
+14005ac45  POP_VREG_Q   v90 = 0x16
+14005ac47  POP_VREG_Q   vb0 = 0x0
+14005ac49  POP_VREG_Q   v40 = 0x0
+14005ac4b  POP_VREG_Q   v48 = 0x0
+14005ac4d  POP_VREG_Q   va8 = 0x0
+14005ac4f  POP_VREG_Q   v28 = 0x0
+14005ac51  POP_VREG_Q   v38 = 0x0
+14005ac53  POP_VREG_Q   v50 = 0x0
+14005ac55  POP_VREG_Q   v80 = 0x0
+14005ac57  POP_VREG_Q   v60 = 0x0
+14005ac59  POP_VREG_Q   v58 = 0x1
+14005ac5b  POP_VREG_Q   v78 = 0x0
+14005ac5d  POP_VREG_Q   v10 = 0x0
+14005ac5f  POP_VREG_Q   v88 = 0x0
+14005ac61  POP_VREG_Q   v68 = 0x0
+14005ac63  POP_VREG_Q   va0 = 0x0
+14005ac65  POP_VREG_Q   v20 = 0x1400110a2
+14005ac67  PUSH_IMM_Q   0x140001659
+14005ac70  PUSH_VREG_Q  v48 = 0x0
+14005ac72  ADD_Q        in=['0x0', '0x140001659'] out=['0x140001659', '0x6']
+14005ac73  POP_VREG_Q   v98 = 0x6
+14005ac75  POP_VREG_Q   vc0 = 0x140001659
+14005ac77  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005ac78  POP_VREG_Q   vc8 = 0x7ff7ffc8
+14005ac7a  PUSH_VREG_Q  va8 = 0x0
+14005ac7c  POP_VREG_Q   vd0 = 0x0
+14005ac7e  PUSH_VREG_Q  v10 = 0x0
+14005ac80  POP_VREG_Q   vd8 = 0x0
+14005ac82  PUSH_VREG_Q  v40 = 0x0
+14005ac84  POP_VREG_Q   ve0 = 0x0
+14005ac86  PUSH_VREG_Q  v50 = 0x0
+14005ac88  POP_VREG_Q   ve8 = 0x0
+14005ac8a  PUSH_IMM_D   0xcafebabe
+14005ac8f  PUSH_VSP     in=[] out=['0x7ff7ffc4']
+14005ac90  PUSH_IMM_Q   0x4
+14005ac99  ADD_Q        in=['0x4', '0x7ff7ffc4'] out=['0x7ff7ffc8', '0x2']
+14005ac9a  POP_VREG_Q   v18 = 0x2
+14005ac9c  PUSH_IMM_Q   0x20
+14005aca5  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005aca6  POP_VREG_Q   v18 = 0x6
+14005aca8  WRITE_SS_D   in=['0x7ff7ffe8', '0xcafebabe'] out=['0xcafebabe']
+14005aca9  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005acaa  PUSH_IMM_Q   0x40
+14005acb3  ADD_Q        in=['0x40', '0x7ff7ffc8'] out=['0x7ff80008', '0x2']
+14005acb4  POP_VREG_Q   v08 = 0x2
+14005acb6  READ_SS_D    in=['0x7ff80008'] out=['0x31'] mem=[('R', '0x7ff80008', '0x31')]
+14005acb7  POP_VREG_D   v58 = 0x31
+14005acb9  PUSH_IMM_D   0x0
+14005acbe  POP_VREG_D   v5c = 0x0
+14005acc0  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005acc1  PUSH_IMM_Q   0x20
+14005acca  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005accb  POP_VREG_Q   v18 = 0x6
+14005accd  READ_SS_D    in=['0x7ff7ffe8', '0xcafebabe'] out=['0xcafebabe']
+14005acce  POP_VREG_D   v20 = 0xcafebabe
+14005acd0  PUSH_IMM_D   0x0
+14005acd5  POP_VREG_D   v24 = 0x0
+14005acd7  PUSH_VREG_D  v58 = 0x31
+14005acd9  PUSH_VREG_D  v58 = 0x31
+14005acdb  NOR_D        in=['0x31', '0x31'] out=['0xffffffce', '0x82']
+14005acdc  POP_VREG_Q   vb8 = 0x82
+14005acde  PUSH_VREG_D  v20 = 0xcafebabe
+14005ace0  PUSH_VREG_D  v20 = 0xcafebabe
+14005ace2  NOR_D        in=['0xcafebabe', '0xcafebabe'] out=['0x35014541', '0x6']
+14005ace3  POP_VREG_Q   v18 = 0x6
+14005ace5  NOR_D        in=['0x35014541', '0xffffffce'] out=['0x30', '0x6']
+14005ace6  POP_VREG_Q   vb8 = 0x6
+14005ace8  PUSH_VREG_D  v58 = 0x31
+14005acea  PUSH_VREG_D  v20 = 0xcafebabe
+14005acec  NOR_D        in=['0xcafebabe', '0x31'] out=['0x35014540', '0x2']
+14005aced  POP_VREG_Q   v98 = 0x2
+14005acef  NOR_D        in=['0x35014540', '0x30'] out=['0xcafeba8f', '0x82']
+14005acf0  POP_VREG_Q   v70 = 0x82
+14005acf2  POP_VREG_D   v20 = 0xcafeba8f
+14005acf4  PUSH_IMM_D   0x0
+14005acf9  POP_VREG_D   v24 = 0x0
+14005acfb  PUSH_VREG_D  v20 = 0xcafeba8f
+14005acfd  POP_VREG_D   v58 = 0xcafeba8f
+14005acff  PUSH_IMM_D   0x0
+14005ad04  POP_VREG_D   v5c = 0x0
+14005ad06  PUSH_VREG_D  v58 = 0xcafeba8f
+14005ad08  PUSH_VSP     in=[] out=['0x7ff7ffc4']
+14005ad09  PUSH_IMM_Q   0x4
+14005ad12  ADD_Q        in=['0x4', '0x7ff7ffc4'] out=['0x7ff7ffc8', '0x2']
+14005ad13  POP_VREG_Q   v70 = 0x2
+14005ad15  PUSH_IMM_Q   0x20
+14005ad1e  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005ad1f  POP_VREG_Q   v30 = 0x6
+14005ad21  WRITE_SS_D   in=['0x7ff7ffe8', '0xcafeba8f'] out=['0xcafeba8f']
+14005ad22  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005ad23  PUSH_IMM_Q   0x20
+14005ad2c  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005ad2d  POP_VREG_Q   v98 = 0x6
+14005ad2f  READ_SS_D    in=['0x7ff7ffe8', '0xcafeba8f'] out=['0xcafeba8f']
+14005ad30  POP_VREG_D   v58 = 0xcafeba8f
+14005ad32  PUSH_IMM_D   0x0
+14005ad37  POP_VREG_D   v5c = 0x0
+14005ad39  PUSH_IMM_B   0x7
+14005ad3b  PUSH_VREG_D  v58 = 0xcafeba8f
+14005ad3d  SHL_D        in=['0xcafeba8f', '0x7'] out=['0x7f5d4780', '0x803']
+14005ad3e  POP_VREG_Q   v70 = 0x803
+14005ad40  POP_VREG_D   v58 = 0x7f5d4780
+14005ad42  PUSH_IMM_D   0x0
+14005ad47  POP_VREG_D   v5c = 0x0
+14005ad49  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005ad4a  PUSH_IMM_Q   0x20
+14005ad53  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005ad54  POP_VREG_Q   v00 = 0x6
+14005ad56  READ_SS_D    in=['0x7ff7ffe8', '0xcafeba8f'] out=['0xcafeba8f']
+14005ad57  POP_VREG_D   v20 = 0xcafeba8f
+14005ad59  PUSH_IMM_D   0x0
+14005ad5e  POP_VREG_D   v24 = 0x0
+14005ad60  PUSH_IMM_B   0x19
+14005ad62  PUSH_VREG_D  v20 = 0xcafeba8f
+14005ad64  SHR_D        in=['0xcafeba8f', '0x19'] out=['0x65', '0x6']
+14005ad65  POP_VREG_Q   v18 = 0x6
+14005ad67  POP_VREG_D   v20 = 0x65
+14005ad69  PUSH_IMM_D   0x0
+14005ad6e  POP_VREG_D   v24 = 0x0
+14005ad70  PUSH_VREG_D  v20 = 0x65
+14005ad72  PUSH_VREG_D  v20 = 0x65
+14005ad74  NAND_D       in=['0x65', '0x65'] out=['0xffffff9a', '0x86']
+14005ad75  POP_VREG_Q   v00 = 0x86
+14005ad77  PUSH_VREG_D  v58 = 0x7f5d4780
+14005ad79  PUSH_VREG_D  v58 = 0x7f5d4780
+14005ad7b  NAND_D       in=['0x7f5d4780', '0x7f5d4780'] out=['0x80a2b87f', '0x82']
+14005ad7c  POP_VREG_Q   vb8 = 0x82
+14005ad7e  NAND_D       in=['0x80a2b87f', '0xffffff9a'] out=['0x7f5d47e5', '0x2']
+14005ad7f  POP_VREG_Q   v98 = 0x2
+14005ad81  POP_VREG_D   v58 = 0x7f5d47e5
+14005ad83  PUSH_IMM_D   0x0
+14005ad88  POP_VREG_D   v5c = 0x0
+14005ad8a  PUSH_VREG_D  v58 = 0x7f5d47e5
+14005ad8c  PUSH_VSP     in=[] out=['0x7ff7ffc4']
+14005ad8d  PUSH_IMM_Q   0x4
+14005ad96  ADD_Q        in=['0x4', '0x7ff7ffc4'] out=['0x7ff7ffc8', '0x2']
+14005ad97  POP_VREG_Q   v18 = 0x2
+14005ad99  PUSH_IMM_Q   0x20
+14005ada2  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005ada3  POP_VREG_Q   v08 = 0x6
+14005ada5  WRITE_SS_D   in=['0x7ff7ffe8', '0x7f5d47e5'] out=['0x7f5d47e5']
+14005ada6  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005ada7  PUSH_IMM_Q   0x20
+14005adb0  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005adb1  POP_VREG_Q   vb8 = 0x6
+14005adb3  READ_SS_D    in=['0x7ff7ffe8', '0x7f5d47e5'] out=['0x7f5d47e5']
+14005adb4  POP_VREG_D   v58 = 0x7f5d47e5
+14005adb6  PUSH_IMM_D   0x0
+14005adbb  POP_VREG_D   v5c = 0x0
+14005adbd  PUSH_IMM_D   0x1337
+14005adc2  PUSH_VREG_D  v58 = 0x7f5d47e5
+14005adc4  ADD_D        in=['0x7f5d47e5', '0x1337'] out=['0x7f5d5b1c', '0x2']
+14005adc5  POP_VREG_Q   v08 = 0x2
+14005adc7  POP_VREG_D   v58 = 0x7f5d5b1c
+14005adc9  PUSH_IMM_D   0x0
+14005adce  POP_VREG_D   v5c = 0x0
+14005add0  PUSH_VREG_D  v58 = 0x7f5d5b1c
+14005add2  PUSH_VSP     in=[] out=['0x7ff7ffc4']
+14005add3  PUSH_IMM_Q   0x4
+14005addc  ADD_Q        in=['0x4', '0x7ff7ffc4'] out=['0x7ff7ffc8', '0x2']
+14005addd  POP_VREG_Q   v70 = 0x2
+14005addf  PUSH_IMM_Q   0x20
+14005ade8  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005ade9  POP_VREG_Q   v18 = 0x6
+14005adeb  WRITE_SS_D   in=['0x7ff7ffe8', '0x7f5d5b1c'] out=['0x7f5d5b1c']
+14005adec  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005aded  PUSH_IMM_Q   0x20
+14005adf6  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005adf7  POP_VREG_Q   v98 = 0x6
+14005adf9  READ_SS_D    in=['0x7ff7ffe8', '0x7f5d5b1c'] out=['0x7f5d5b1c']
+14005adfa  POP_VREG_D   v58 = 0x7f5d5b1c
+14005adfc  PUSH_IMM_D   0x0
+14005ae01  POP_VREG_D   v5c = 0x0
+14005ae03  PUSH_IMM_D   0x21524110
+14005ae08  PUSH_VREG_D  v58 = 0x7f5d5b1c
+14005ae0a  NAND_D       in=['0x7f5d5b1c', '0x21524110'] out=['0xdeafbeef', '0x82']
+14005ae0b  POP_VREG_Q   vb8 = 0x82
+14005ae0d  PUSH_IMM_D   0xdeadbeef
+14005ae12  PUSH_VREG_D  v58 = 0x7f5d5b1c
+14005ae14  PUSH_VREG_D  v58 = 0x7f5d5b1c
+14005ae16  NAND_D       in=['0x7f5d5b1c', '0x7f5d5b1c'] out=['0x80a2a4e3', '0x82']
+14005ae17  POP_VREG_Q   v70 = 0x82
+14005ae19  NAND_D       in=['0x80a2a4e3', '0xdeadbeef'] out=['0x7f5f5b1c', '0x2']
+14005ae1a  POP_VREG_Q   v70 = 0x2
+14005ae1c  NAND_D       in=['0x7f5f5b1c', '0xdeafbeef'] out=['0xa1f0e5f3', '0x86']
+14005ae1d  POP_VREG_Q   vb8 = 0x86
+14005ae1f  POP_VREG_D   v58 = 0xa1f0e5f3
+14005ae21  PUSH_IMM_D   0x0
+14005ae26  POP_VREG_D   v5c = 0x0
+14005ae28  PUSH_VREG_D  v58 = 0xa1f0e5f3
+14005ae2a  PUSH_VSP     in=[] out=['0x7ff7ffc4']
+14005ae2b  PUSH_IMM_Q   0x4
+14005ae34  ADD_Q        in=['0x4', '0x7ff7ffc4'] out=['0x7ff7ffc8', '0x2']
+14005ae35  POP_VREG_Q   v98 = 0x2
+14005ae37  PUSH_IMM_Q   0x20
+14005ae40  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005ae41  POP_VREG_Q   v18 = 0x6
+14005ae43  WRITE_SS_D   in=['0x7ff7ffe8', '0xa1f0e5f3'] out=['0xa1f0e5f3']
+14005ae44  PUSH_IMM_D   0x45d9f3b
+14005ae49  PUSH_VSP     in=[] out=['0x7ff7ffc4']
+14005ae4a  PUSH_IMM_Q   0x4
+14005ae53  ADD_Q        in=['0x4', '0x7ff7ffc4'] out=['0x7ff7ffc8', '0x2']
+14005ae54  POP_VREG_Q   v98 = 0x2
+14005ae56  PUSH_IMM_Q   0x20
+14005ae5f  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005ae60  POP_VREG_Q   v98 = 0x6
+14005ae62  READ_SS_D    in=['0x7ff7ffe8', '0xa1f0e5f3'] out=['0xa1f0e5f3']
+14005ae63  IMUL_D       in=['0xa1f0e5f3', '0x45d9f3b'] out=['0xfe655d9a', '0x469dec01', '0x803']
+14005ae64  POP_VREG_Q   v70 = 0x803
+14005ae66  POP_VREG_D   v98 = 0xfe655d9a
+14005ae68  POP_VREG_D   v58 = 0x469dec01
+14005ae6a  PUSH_IMM_D   0x0
+14005ae6f  POP_VREG_D   v5c = 0x0
+14005ae71  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005ae72  PUSH_IMM_Q   0x20
+14005ae7b  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005ae7c  POP_VREG_Q   v18 = 0x6
+14005ae7e  READ_SS_D    in=['0x7ff7ffe8', '0xa1f0e5f3'] out=['0xa1f0e5f3']
+14005ae7f  POP_VREG_D   v20 = 0xa1f0e5f3
+14005ae81  PUSH_IMM_D   0x0
+14005ae86  POP_VREG_D   v24 = 0x0
+14005ae88  PUSH_IMM_B   0x10
+14005ae8a  PUSH_VREG_D  v20 = 0xa1f0e5f3
+14005ae8c  SHR_D        in=['0xa1f0e5f3', '0x10'] out=['0xa1f0', '0x7']
+14005ae8d  POP_VREG_Q   v98 = 0x7
+14005ae8f  POP_VREG_D   v20 = 0xa1f0
+14005ae91  PUSH_IMM_D   0x0
+14005ae96  POP_VREG_D   v24 = 0x0
+14005ae98  PUSH_VREG_D  v20 = 0xa1f0
+14005ae9a  PUSH_VREG_D  v20 = 0xa1f0
+14005ae9c  NOR_D        in=['0xa1f0', '0xa1f0'] out=['0xffff5e0f', '0x86']
+14005ae9d  POP_VREG_Q   v18 = 0x86
+14005ae9f  PUSH_VREG_D  v58 = 0x469dec01
+14005aea1  PUSH_VREG_D  v58 = 0x469dec01
+14005aea3  NAND_D       in=['0x469dec01', '0x469dec01'] out=['0xb96213fe', '0x82']
+14005aea4  POP_VREG_Q   vb8 = 0x82
+14005aea6  NOR_D        in=['0xb96213fe', '0xffff5e0f'] out=['0xa000', '0x6']
+14005aea7  POP_VREG_Q   vb8 = 0x6
+14005aea9  PUSH_VREG_D  v20 = 0xa1f0
+14005aeab  PUSH_VREG_D  v58 = 0x469dec01
+14005aead  NOR_D        in=['0x469dec01', '0xa1f0'] out=['0xb962120e', '0x82']
+14005aeae  POP_VREG_Q   v18 = 0x82
+14005aeb0  NOR_D        in=['0xb962120e', '0xa000'] out=['0x469d4df1', '0x2']
+14005aeb1  POP_VREG_Q   vb8 = 0x2
+14005aeb3  POP_VREG_D   v58 = 0x469d4df1
+14005aeb5  PUSH_IMM_D   0x0
+14005aeba  POP_VREG_D   v5c = 0x0
+14005aebc  PUSH_VREG_D  v58 = 0x469d4df1
+14005aebe  PUSH_VSP     in=[] out=['0x7ff7ffc4']
+14005aebf  PUSH_IMM_Q   0x4
+14005aec8  ADD_Q        in=['0x4', '0x7ff7ffc4'] out=['0x7ff7ffc8', '0x2']
+14005aec9  POP_VREG_Q   v18 = 0x2
+14005aecb  PUSH_IMM_Q   0x20
+14005aed4  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005aed5  POP_VREG_Q   v00 = 0x6
+14005aed7  WRITE_SS_D   in=['0x7ff7ffe8', '0x469d4df1'] out=['0x469d4df1']
+14005aed8  PUSH_VSP     in=[] out=['0x7ff7ffc8']
+14005aed9  PUSH_IMM_Q   0x20
+14005aee2  ADD_Q        in=['0x20', '0x7ff7ffc8'] out=['0x7ff7ffe8', '0x6']
+14005aee3  POP_VREG_Q   vb8 = 0x6
+14005aee5  READ_SS_D    in=['0x7ff7ffe8', '0x469d4df1'] out=['0x469d4df1']
+14005aee6  POP_VREG_D   v58 = 0x469d4df1
+14005aee8  PUSH_IMM_D   0x0
+14005aeed  POP_VREG_D   v5c = 0x0
+14005aeef  PUSH_IMM_Q   0x30
+14005aef8  PUSH_VSP     in=[] out=['0x7ff7ffc0']
+14005aef9  PUSH_IMM_Q   0x8
+14005af02  ADD_Q        in=['0x8', '0x7ff7ffc0'] out=['0x7ff7ffc8', '0x2']
+14005af03  POP_VREG_Q   v30 = 0x2
+14005af05  ADD_Q        in=['0x7ff7ffc8', '0x30'] out=['0x7ff7fff8', '0x2']
+14005af06  POP_VREG_Q   v18 = 0x2
+14005af08  POP_VSP      in=['0x7ff7fff8'] out=[]
+14005af09  PUSH_VSP     in=[] out=['0x7ff7fff8']
+14005af0a  POP_VREG_Q   vc8 = 0x7ff7fff8
+14005af0c  POP_VREG_Q   v30 = 0x0
+14005af0e  PUSH_VSP     in=[] out=['0x7ff80000']
+14005af0f  POP_VREG_Q   vc8 = 0x7ff80000
+14005af11  PUSH_VREG_Q  v20 = 0xa1f0
+14005af13  PUSH_VREG_Q  va0 = 0x0
+14005af15  PUSH_VREG_Q  v68 = 0x0
+14005af17  PUSH_VREG_Q  v88 = 0x0
+14005af19  PUSH_VREG_Q  v10 = 0x0
+14005af1b  PUSH_VREG_Q  v78 = 0x0
+14005af1d  PUSH_VREG_Q  v58 = 0x469d4df1
+14005af1f  PUSH_VREG_Q  v60 = 0x0
+14005af21  PUSH_VREG_Q  v80 = 0x0
+14005af23  PUSH_VREG_Q  v50 = 0x0
+14005af25  PUSH_VREG_Q  v38 = 0x0
+14005af27  PUSH_VREG_Q  v28 = 0x0
+14005af29  PUSH_VREG_Q  va8 = 0x0
+14005af2b  PUSH_VREG_Q  v30 = 0x0
+14005af2d  PUSH_VREG_Q  vb0 = 0x0
+14005af2f  PUSH_VREG_Q  v18 = 0x2
+14005af31  VMEXIT       in=['0x2', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0'] out=[] mem=[('R', '0x7ff7ffc0', '0x0'), ('R', '0x7ff7ffc8', '0x469d4df1'), ('R', '0x7ff7ffd0', '0x0'), ('R', '0x7ff7ffd8', '0x0'), ('R', '0x7ff7ffe0', '0x0'), ('R', '0x7ff7ffe8', '0x0'), ('R', '0x7ff7fff0', '0x0'), ('R', '0x7ff7fff8', '0xa1f0'), ('R', '0x7ff80000', '0xdead0000')]

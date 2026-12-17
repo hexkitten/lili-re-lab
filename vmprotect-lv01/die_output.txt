@@ -1,0 +1,16 @@
+== lv01_x64.vmp.exe
+PE64
+    Linker: Microsoft Linker (14.50.35721)
+    Compiler: Microsoft Visual C/C++ (19.50.35721) [C++]
+    Library: Microsoft C/C++ Runtime [dynamic]
+    Tool: Microsoft Visual Studio (2026, 18.0-18.3)
+    Debug data: Records [CodeView, VC Feature]
+
+== lv01_x86.vmp.exe
+PE32
+    Linker: Microsoft Linker (14.50.35721)
+    Compiler: Microsoft Visual C/C++ (19.50.35721) [C++]
+    Library: Microsoft C/C++ Runtime [dynamic]
+    Tool: Microsoft Visual Studio (2026, 18.0-18.3)
+    Debug data: Records [CodeView, VC Feature]
+
