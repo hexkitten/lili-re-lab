@@ -1,0 +1,38 @@
+# binaries and samples
+*.exe
+*.dll
+*.sys
+*.so
+*.bin
+*.i64
+*.idb
+*.deb
+*.zip
+samples/
+bins/
+
+# traces and analysis artifacts
+traces/
+out/
+scratch/
+*.pkl
+*.jsonl
+*.log
+
+# environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+ghidra_proj*/
+*.gpr
+*.rep/
+
+# third-party tools/rules (install separately)
+tools/
+rules/capa-rules/
+
+# secrets
+.env
+*.pem
+*.key
